@@ -3,7 +3,8 @@
 
 This project demonstrates how to perform multiple linear regression using Python, pandas, numpy, matplotlib, seaborn, and scikit-learn. The objective is to predict the index price based on interest rate and unemployment rate using an economic dataset.
 
-## Steps Covered
+## Steps Covered:-
+..................
 
 1. **Import Libraries**  
    Import essential libraries for data manipulation, visualization, and modeling.
