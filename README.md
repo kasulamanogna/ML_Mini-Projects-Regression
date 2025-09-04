@@ -58,7 +58,7 @@ This project demonstrates how to perform multiple linear regression using Python
 2. Place the dataset (`economic_index.csv`) in the specified path.
 3. Run the notebook step by step to see the results and visualizations.
 
-...................................................................................................................
+...................................................................................................................................................................
 
 2.Simple Linear Regression Mini Project
   -------------------------------------
@@ -123,7 +123,7 @@ This project demonstrates how to perform simple linear regression using Python, 
 2. Place the dataset (`Linear Regression.csv`) in the specified path.
 3. Run the notebook step by step to see the results and visualizations.
 
-...................................................................................................................
+...................................................................................................................................................................
 
 3.Polynomial Regression Mini Project
   ----------------------------------
@@ -172,7 +172,7 @@ This project demonstrates how to perform polynomial regression using Python, pan
 1. Install the required libraries (if not already installed).
 2. Run the notebook step by step to see the results, visualizations, and model performance.
 
-...................................................................................................................
+...................................................................................................................................................................
 
 4.Polynomial Regression Example Project
 
